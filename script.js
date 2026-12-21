@@ -1,31 +1,18 @@
-// Navigation menu and photo timeline controls.
+// Mobile navigation. The photo timeline pauses on hover and keyboard focus only.
 document.addEventListener("DOMContentLoaded", () => {
-  const menuButton = document.querySelector(".menu-toggle");
+  const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector("#primary-nav");
-
-  if (menuButton && nav) {
-    menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
+  if (toggle && nav) {
+    toggle.addEventListener("click", () => {
+      const isOpen = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!isOpen));
       nav.classList.toggle("is-open", !isOpen);
     });
-
-    nav.querySelectorAll("a").forEach((link) => {
+    nav.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
-        menuButton.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-expanded", "false");
         nav.classList.remove("is-open");
       });
-    });
-  }
-
-  const timeline = document.querySelector(".timeline-window");
-  if (timeline) {
-    // A tap toggles pause/resume on touchscreens. Hover and keyboard focus
-    // continue to pause automatically through CSS.
-    timeline.addEventListener("pointerdown", (event) => {
-      if (event.pointerType === "touch") {
-        timeline.classList.toggle("is-paused");
-      }
     });
   }
 });

@@ -1,7 +1,7 @@
 /* Sumari & Wynand wedding palette: powder blue, dusty blue, ivory and soft sage. */
 :root {
-  --paper: #ffffff;
-  --paper-deep: #f7fafc;
+  --paper: #c7e2f8;
+  --paper-deep: #b9d8f0;
   --ink: #303b43;
   --muted: #71808a;
   --accent: #638eae;
@@ -17,12 +17,12 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-body { margin: 0; color: var(--ink); background: #ffffff; font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
 .skip-link { position: absolute; left: -9999px; top: 1rem; z-index: 20; background: white; padding: .8rem; }
 .skip-link:focus { left: 1rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-.site-header { height: 78px; padding: 0 7vw; display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,.97); position: relative; z-index: 5; }
+.site-header { height: 78px; padding: 0 7vw; display: flex; align-items: center; justify-content: space-between; background: rgba(199,226,248,.97); position: relative; z-index: 5; }
 .wordmark { text-decoration: none; font: 500 1.55rem var(--serif); letter-spacing: .04em; color: #587d98; }
 .wordmark span { color: var(--powder); font-style: italic; }
 h1 span { color: #fff; font-style: italic; text-shadow: 0 1px 5px rgba(48,59,67,.35); }
@@ -31,10 +31,10 @@ h1 span { color: #fff; font-style: italic; text-shadow: 0 1px 5px rgba(48,59,67,
 .primary-nav a:hover, .text-link:hover, .inline-link:hover { color: var(--accent); }
 .primary-nav .nav-rsvp { border: 1px solid var(--accent); padding: .75rem 1.25rem; color: #587d98; }
 .menu-toggle { display: none; }
-.hero { min-height: min(760px, 82vh); position: relative; display: grid; place-items: center; color: var(--ink); overflow: hidden; background: #d7ebfb; }
+.hero { min-height: min(760px, 82vh); position: relative; display: grid; place-items: center; color: var(--ink); overflow: hidden; background: #e7f6ff; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
 .hero-image { background: url("assets/couple-hero.jpg") center 48% / cover no-repeat, #d7ebfb; transform: scale(1.01); }
-.hero-shade { background: #d7ebfb; }
+.hero-shade { background: rgba(215,235,251,.70); }
 .hero-content { position: relative; z-index: 1; text-align: center; padding: 5rem 1.5rem; }
 .eyebrow { font-size: .65rem; letter-spacing: .22em; font-weight: 600; }
 .hero-eyebrow { margin-bottom: 1.5rem; }
@@ -64,7 +64,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
 .story-photo-wide { padding-top: 0; }
 .story-photo figcaption { padding-top: .8rem; color: var(--muted); font: italic .95rem var(--serif); }
 /* Independently moving photo timeline; pauses on hover and keyboard focus. */
-.photo-timeline { overflow: hidden; padding: 6.5rem 0 5.5rem; background: #ffffff; }
+.photo-timeline { overflow: hidden; padding: 6.5rem 0 5.5rem; background: #c7e2f8; }
 .photo-timeline .section-heading { padding: 0 7vw; margin-bottom: 2.5rem; }
 .timeline-window { overflow: hidden; width: 100%; outline-offset: -5px; }
 .timeline-track { display: flex; width: max-content; animation: timeline-scroll 105s linear infinite; }
@@ -83,7 +83,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
 .detail-item p { margin: .45rem 0 0; font: 1.05rem/1.6 var(--serif); }
 .inline-link { display: inline-block; margin-top: .6rem; color: #587d98; font-size: .75rem; text-decoration: none; }
 .text-link { display: inline-block; margin-top: 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--accent); text-decoration: none; font-size: .68rem; text-transform: uppercase; letter-spacing: .12em; }
-.travel { padding: 8rem 7vw; background: #ffffff; width: 100%; }
+.travel { padding: 8rem 7vw; background: #c7e2f8; width: 100%; }
 .travel-grid { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid var(--line); }
 .travel-card { padding: 2rem 2rem 1rem 0; }
 .travel-card + .travel-card { border-left: 1px solid var(--line); padding-left: 2rem; }
@@ -94,7 +94,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
 .rsvp-banner h2 { margin-bottom: 1rem; }
 .rsvp-banner > p:not(.eyebrow) { color: #65747d; font: 1.05rem/1.7 var(--serif); margin-bottom: 2rem; }
 .rsvp-banner small { display: block; margin-top: 1.3rem; color: var(--muted); font-size: .7rem; }
-.site-footer { min-height: 125px; padding: 2rem 7vw; display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #ffffff; }
+.site-footer { min-height: 125px; padding: 2rem 7vw; display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #c7e2f8; }
 .site-footer p, .back-top { margin: 0; color: var(--muted); font-size: .58rem; letter-spacing: .16em; text-decoration: none; }
 @media (max-width: 700px) {
   .site-header { height: 68px; padding: 0 6%; }
@@ -106,7 +106,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
   .primary-nav .nav-rsvp { text-align: center; margin-top: .5rem; }
   .hero { min-height: 690px; min-height: 82svh; }
   .hero-image { background-position: 54% center; }
-  .hero-shade { background: #d7ebfb; }
+  .hero-shade { background: rgba(215,235,251,.70); }
   .hero-date { line-height: 1.8; }
   .section-wrap { width: 88%; }
   .story.section-wrap, .travel.section-wrap { width: 100%; padding-left: 6%; padding-right: 6%; }
@@ -132,3 +132,58 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
   .site-footer p { order: 3; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; } .timeline-window { overflow-x: auto; } .timeline-track { transform: none; } }
+
+
+/* Multi-page navigation and page layouts */
+.site-header { position: sticky; top: 0; }
+.primary-nav a[aria-current="page"] { color: var(--accent); }
+.page-hero {
+  min-height: 42vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 5rem 7vw;
+  background: #d7ebfb;
+}
+.page-hero .eyebrow { margin-bottom: 1rem; }
+.page-hero h1 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  color: var(--ink);
+  margin-bottom: .8rem;
+}
+.page-hero p:last-child {
+  color: #65747d;
+  font: 1.05rem/1.8 var(--serif);
+  max-width: 620px;
+  margin: 0 auto;
+}
+.page-content { width: min(1120px, 86%); margin: 0 auto; padding: clamp(4rem, 8vw, 7rem) 0; }
+.page-intro { max-width: 760px; margin: 0 auto 4rem; text-align: center; }
+.page-intro p { color: #65747d; font: 1.08rem/1.9 var(--serif); }
+.story-page-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.story-page-grid figure { margin: 0; }
+.story-page-grid img { display: block; width: 100%; height: 440px; object-fit: cover; background: var(--pale-blue); }
+.story-page-grid figure:nth-child(even) { padding-top: 4rem; }
+.story-page-grid figcaption { padding-top: .8rem; color: var(--muted); font: italic .95rem var(--serif); }
+.photo-timeline { margin: 0; }
+.itinerary { max-width: 820px; margin: 0 auto; }
+.itinerary-item { display: grid; grid-template-columns: 155px 1fr; gap: 2rem; padding: 1.8rem 0; border-top: 1px solid var(--line); align-items: baseline; }
+.itinerary-time { color: #6689a0; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; }
+.itinerary-item h3 { font: 400 1.8rem var(--serif); margin: 0 0 .4rem; }
+.itinerary-item p { color: var(--muted); margin: 0; font-size: .88rem; line-height: 1.7; }
+.travel-section { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; padding: 2.5rem 0; border-top: 1px solid var(--line); }
+.travel-section h2 { font: 400 2.2rem/1.2 var(--serif); margin-bottom: 1rem; }
+.travel-section p { color: #65747d; font: 1rem/1.8 var(--serif); }
+.travel-section a { color: #587d98; }
+.page-cta { text-align: center; padding: 5rem 1.5rem; background: #b9d8f0; }
+.page-cta h2 { font: 400 clamp(2.5rem, 5vw, 4rem)/1.1 var(--serif); margin: .7rem 0 1.2rem; }
+.page-cta p { color: #65747d; font: 1rem/1.7 var(--serif); }
+@media (max-width: 700px) {
+  .page-hero { min-height: 35vh; padding: 4rem 6%; }
+  .page-content { width: 88%; }
+  .story-page-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .story-page-grid figure:nth-child(even) { padding-top: 0; }
+  .story-page-grid img { height: 300px; }
+  .itinerary-item { grid-template-columns: 1fr; gap: .5rem; }
+  .travel-section { grid-template-columns: 1fr; gap: .5rem; }
+}
