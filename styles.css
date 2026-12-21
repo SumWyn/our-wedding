@@ -64,7 +64,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
 .story-photo-wide { padding-top: 0; }
 .story-photo figcaption { padding-top: .8rem; color: var(--muted); font: italic .95rem var(--serif); }
 /* Independently moving photo timeline; pauses on hover and keyboard focus. */
-.photo-timeline { overflow: hidden; padding: 6.5rem 0 5.5rem; background: #c7e2f8; }
+.photo-timeline { overflow: hidden; padding: 6.5rem 0 5.5rem; background: #ffffff; }
 .photo-timeline .section-heading { padding: 0 7vw; margin-bottom: 2.5rem; }
 .timeline-window { overflow: hidden; width: 100%; outline-offset: -5px; }
 .timeline-track { display: flex; width: max-content; animation: timeline-scroll 105s linear infinite; }
@@ -83,7 +83,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
 .detail-item p { margin: .45rem 0 0; font: 1.05rem/1.6 var(--serif); }
 .inline-link { display: inline-block; margin-top: .6rem; color: #587d98; font-size: .75rem; text-decoration: none; }
 .text-link { display: inline-block; margin-top: 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--accent); text-decoration: none; font-size: .68rem; text-transform: uppercase; letter-spacing: .12em; }
-.travel { padding: 8rem 7vw; background: #c7e2f8; width: 100%; }
+.travel { padding: 8rem 7vw; background: #ffffff; width: 100%; }
 .travel-grid { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid var(--line); }
 .travel-card { padding: 2rem 2rem 1rem 0; }
 .travel-card + .travel-card { border-left: 1px solid var(--line); padding-left: 2rem; }
@@ -94,7 +94,7 @@ h1 { font: 400 clamp(3.7rem, 10vw, 8.8rem)/1.05 var(--serif); letter-spacing: -.
 .rsvp-banner h2 { margin-bottom: 1rem; }
 .rsvp-banner > p:not(.eyebrow) { color: #65747d; font: 1.05rem/1.7 var(--serif); margin-bottom: 2rem; }
 .rsvp-banner small { display: block; margin-top: 1.3rem; color: var(--muted); font-size: .7rem; }
-.site-footer { min-height: 125px; padding: 2rem 7vw; display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #c7e2f8; }
+.site-footer { min-height: 125px; padding: 2rem 7vw; display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #ffffff; }
 .site-footer p, .back-top { margin: 0; color: var(--muted); font-size: .58rem; letter-spacing: .16em; text-decoration: none; }
 @media (max-width: 700px) {
   .site-header { height: 68px; padding: 0 6%; }
