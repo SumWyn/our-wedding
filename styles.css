@@ -31,7 +31,7 @@ h1 span { color: #fff; font-style: italic; text-shadow: 0 1px 5px rgba(48,59,67,
 .primary-nav a:hover, .text-link:hover, .inline-link:hover { color: var(--accent); }
 .primary-nav .nav-rsvp { border: 1px solid var(--accent); padding: .75rem 1.25rem; color: #587d98; }
 .menu-toggle { display: none; }
-.hero { min-height: min(760px, 82vh); position: relative; display: grid; place-items: center; color: var(--ink); overflow: hidden; background: #d7ebfb; }
+.hero { min-height: min(760px, 82vh); position: relative; display: grid; place-items: center; color: var(--ink); overflow: hidden; background: #e7f6ff; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
 .hero-image { background: url("assets/couple-hero.jpg") center 48% / cover no-repeat, #d7ebfb; transform: scale(1.01); }
 .hero-shade { background: rgba(215,235,251,.70); }
